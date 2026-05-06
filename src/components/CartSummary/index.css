@@ -1,0 +1,200 @@
+/* Write your CSS here */
+.cart-summary-container {
+  font-family: Roboto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 24px;
+}
+
+.order-total-label {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.order-total-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.total-items {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  padding: 10px;
+  padding-left: 16px;
+  padding-right: 16px;
+  outline: none;
+  cursor: pointer;
+}
+
+.checkout-button:hover {
+  background-color: #0756b3;
+}
+
+.popup-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 70vw;
+  max-width: 90vw;
+  border-radius: 30px;
+}
+
+.popup-container {
+  font-family: 'Roboto';
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  max-width: 90vw;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.popup-close-button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #475569;
+}
+
+.popup-close-button:hover {
+  background-color: #e2e8f0;
+}
+
+.popup-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.payment-methods-container {
+  margin-bottom: 24px;
+}
+
+.payment-methods-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 14px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.payment-radio {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #0967d2;
+}
+
+.payment-label {
+  font-size: 15px;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.disabled-label {
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.order-summary-container {
+  background-color: #f8fafc;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+}
+
+.order-summary-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 12px;
+}
+
+.summary-items,
+.summary-price {
+  font-size: 15px;
+  color: #475569;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.summary-label {
+  font-weight: 500;
+}
+
+.summary-value {
+  font-weight: 700;
+  color: #0967d2;
+}
+
+.confirm-order-button {
+  width: 100%;
+  padding: 13px;
+  background-color: #0967d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.confirm-order-button:hover:not(:disabled) {
+  background-color: #0756b3;
+}
+
+.disabled-button {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.order-success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.order-success-msg {
+  font-size: 20px;
+  font-weight: 700;
+  color: #16a34a;
+  text-align: center;
+}
